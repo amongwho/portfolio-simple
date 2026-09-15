@@ -5,8 +5,6 @@ import { Link, Routes, Route } from "react-router-dom";
 
 import { Projects } from "../../pages/Projects.jsx";
 import { Contact } from "../../pages/Contact.jsx";
-import { Login } from "../../pages/Login.jsx";
-import { Notes } from "../../pages/Notes.jsx";
 import ProtectedRoute from "../ProtectedRoute.jsx";
 
 export const LandingPage = () => {
@@ -71,9 +69,6 @@ export const LandingPage = () => {
                 <Link to="/contact" className={styles.links}>
                   CONTACT/CV
                 </Link>{" "}
-                <Link to="/login" className={styles.links}>
-                  LOGIN
-                </Link>
               </nav>
 
               <div className={styles.tools}>
@@ -108,15 +103,6 @@ export const LandingPage = () => {
         />
         <Route path="/projects" element={<Projects />} />
         <Route path="/contact" element={<Contact />} />
-        <Route path="/login" element={<Login />} />
-        <Route
-          path="/notes"
-          element={
-            <ProtectedRoute>
-              <Notes />
-            </ProtectedRoute>
-          }
-        />
       </Routes>
     </>
   );
