@@ -7,6 +7,8 @@ import {
 import styles from "./Projects.module.css";
 import budgetingImage from "../assets/budgeting_web.png";
 import inventoryImage from "../assets/inventory_web.png";
+import ticketingImage from "../assets/ticketing_web.png";
+
 import Modal from "../components/Changelog.jsx";
 
 export const Projects = () => {
@@ -52,6 +54,7 @@ export const Projects = () => {
               "Easy to add Locations, sub-locations and items",
               "Fast and easy to edit,delete and add.",
               "Simple UI",
+              "With Authentication",
             ]}
           />
           <div className={styles.projectButtonWrapper}>
@@ -62,7 +65,31 @@ export const Projects = () => {
             </Modal>
           </div>
         </div>
+        <div className={styles.projectBlock}>
+          <ProjectShowcaseLeft
+            imageUrl={ticketingImage}
+            imageAlt="ticketing System"
+            eyebrow="PERN (POSTRESQL)"
+            title="Ticketing System"
+            description=" A beautifully simple web app that gives individuals and small businesses instant visibility into their spending, savings, and financial goals all in one place."
+            features={[
+              "Income and expense tracking",
+              "Simple UI for faster navigation",
+              "Easy to calculate which budgeting method",
+              "Lightweight and fast",
+            ]}
+          />
+          <div className={styles.projectButtonWrapper}>
+            <button onClick={() => setOpenBudget(true)}>Ticketing System Changelog</button>
+            <Modal isOpen={openBudget} onClose={() => setOpenBudget(false)}>
+              <h2>Some Title</h2>
+              <p>Any content goes here — paragraphs, images, forms, whatever.</p>
+            </Modal>
+          </div>
+        </div>
       </div>
     </>
   );
 };
+
+// changelog button is temporary
