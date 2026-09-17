@@ -7,10 +7,26 @@ export const Contact = () => {
       <main className={styles.contactPage}>
         <header className={styles.header}>
           <h1>Juneginel M. Cordova</h1>
-          <h6 className={styles.subheading}>**As of 5/24/2026**</h6>
+          <h6 className={styles.subheading}>**As of 9/17/2026**</h6>
           {/* <p>address here</p> */}
           {/* <p>phone then email here</p> */}
         </header>
+
+        <section className={styles.section}>
+          <h2>Professional Summary</h2>
+          <p>
+            A Computer Science graduate offering more than a degree — a proven habit of
+            continuous building. Since graduating, I've kept developing independent
+            projects to stay sharp, explore new technologies, and solve real problems
+            end-to-end, rather than letting my skills go stale after school. This
+            ongoing practice means I show up with current, applied knowledge and a
+            portfolio that speaks for itself. I bring adaptability, initiative, and a
+            genuine drive to create value, whether the work calls for technical
+            problem-solving, careful analysis, or close collaboration with a team.
+            I'm looking for opportunities to put that same energy to work solving
+            real challenges, not just add another line to a resume.
+          </p>
+        </section>
 
         <section className={styles.section}>
           <h2>Experience</h2>
@@ -61,6 +77,9 @@ export const Contact = () => {
             <li>
               <strong>Fullstack MERN Inventory System</strong> - CRUD application for
               managing locations, sub-locations, and item details.
+            </li>
+            <li>
+              <strong>Fullstack PERN Ticketing System</strong> - created a system that can handles tickets, separated by open, in progress, resolved, and closed.
             </li>
           </ul>
         </section>

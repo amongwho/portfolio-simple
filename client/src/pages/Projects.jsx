@@ -49,7 +49,7 @@ export const Projects = () => {
             imageAlt="Inventory System"
             eyebrow="MongoDB - Express - React (Vite) - Node.Js"
             title="Inventory System"
-            description=" Flexible inventory system where you can create and rename locations, nest sub-locations within them, and easily add or edit items at every levelin one organized interface.."
+            description=" Flexible inventory system where you can create and rename locations, nest sub-locations within them, and easily add or edit items at every levelin one organized interface."
             features={[
               "Easy to add Locations, sub-locations and items",
               "Fast and easy to edit,delete and add.",
@@ -71,12 +71,11 @@ export const Projects = () => {
             imageAlt="ticketing System"
             eyebrow="PERN (POSTRESQL)"
             title="Ticketing System"
-            description=" A beautifully simple web app that gives individuals and small businesses instant visibility into their spending, savings, and financial goals all in one place."
+            description="A web app for creating, managing, and tracking support tickets in one place."
             features={[
-              "Income and expense tracking",
-              "Simple UI for faster navigation",
-              "Easy to calculate which budgeting method",
-              "Lightweight and fast",
+              "Create, edit, and resolve tickets in seconds",
+              "Clean, intuitive interface for effortless navigation",
+              "Secure login with built-in user authentication",
             ]}
           />
           <div className={styles.projectButtonWrapper}>
