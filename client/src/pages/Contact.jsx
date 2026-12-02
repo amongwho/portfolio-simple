@@ -8,14 +8,12 @@ export const Contact = () => {
         <header className={styles.header}>
           <h1>Juneginel M. Cordova</h1>
           <h6 className={styles.subheading}>**As of 9/17/2026**</h6>
-          {/* <p>address here</p> */}
-          {/* <p>phone then email here</p> */}
         </header>
 
         <section className={styles.section}>
           <h2>Professional Summary</h2>
           <p>
-            A Computer Science graduate offering more than a degree — a proven habit of
+            A Computer Science graduate offering more than a degree, a proven habit of
             continuous building. Since graduating, I've kept developing independent
             projects to stay sharp, explore new technologies, and solve real problems
             end-to-end, rather than letting my skills go stale after school. This
@@ -67,8 +65,7 @@ export const Contact = () => {
           </p>
           <ul>
             <li>
-              <strong>Fullstack MERN Landing Page</strong> - landing page with user
-              authentication and a project showcase interface.
+              <strong>React Landing Page</strong> - landing page for protfolio with cv and project showcase interface.
             </li>
             <li>
               <strong>Budgeting Calculators</strong> - four budgeting tools built with

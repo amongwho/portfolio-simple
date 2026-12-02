@@ -86,6 +86,28 @@ export const Projects = () => {
             </Modal>
           </div>
         </div>
+        <div className={styles.projectBlock}>
+          <ProjectShowcaseRight
+            // imageUrl={inventoryImage}
+            imageAlt="E-commerce"
+            eyebrow="PostgreSQL - Express - React (Vite) - Node.Js - Typescript"
+            title="E-commerce"
+            description="TEMP"
+            features={[
+              // "Easy to add Locations, sub-locations and items",
+              // "Fast and easy to edit,delete and add.",
+              // "Simple UI",
+              // "With Authentication",
+            ]}
+          />
+          <div className={styles.projectButtonWrapper}>
+            <button onClick={() => setOpenInventory(true)}>E-commerce System Changelog</button>
+            <Modal isOpen={openInventory} onClose={() => setOpenInventory(false)}>
+              <h2>Some Title</h2>
+              <p>Any content goes here — paragraphs, images, forms, whatever.</p>
+            </Modal>
+          </div>
+        </div>
       </div>
     </>
   );

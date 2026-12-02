@@ -99,6 +99,7 @@ export const LandingPage = () => {
                 </div>
               </div>
             </section>
+
           }
         />
         <Route path="/projects" element={<Projects />} />
